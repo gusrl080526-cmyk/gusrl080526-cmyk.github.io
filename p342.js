@@ -1292,3 +1292,54 @@ document.getElementById("title").innerHTML; -->
 <script>
     const pEl = document.querySelector("p")
 </script>
+
+<!-- <p id="text"calss="red-color fz20">text</p>
+<script>
+    const pEl = document.querySelector("#text");
+    pEl.classList.remove("red-color", "fz20");
+</script> -->
+<!-- 
+<p id="text">text</p>
+<script>
+    const pEl = document.querySelector("#text");
+    setInterval(function(){
+        pEl.classList.toggle("red-color");
+    }, 1000);
+</script> -->
+
+<!-- <button data-cnt="10">가방 구매</button>
+<button data-cnt="0">신발 구매</button> -->
+<!-- <script>
+    const buttonEls = document.querySelectorAll("button");
+    buttonEls.forEach((el) => {
+        console.log(el.dataset);
+    })
+</script> -->
+
+<!-- <script>
+    const buttonEls = document.querySelectAll("button");
+    buttonEls.forEach((el) => {
+        console.log(el.dataset.cnt);
+    })
+</script> -->
+
+<!-- <script>
+    const buttonEls = document.querySelectorAll("button");
+    buttonEls.forEach((el) => {
+        el.dataset.cnt = 50;
+    })
+</script> -->
+<!-- 
+<a href="https://www.gilbut.co.kr">길벗</a>
+<script>
+    const aEl = document.querySelector("a");
+    const href = aEl.getAttribute("href");
+    console.log(href);
+</script> -->
+<!-- <a href="https://www.gilbut.co.kr">길벗</a>
+<script>
+    const aEl = document.querySelector("a");
+    const href = aEl.getAttribute("href");
+    aEl.setAttribute("href", "https://www.sucoding.kr");
+    aEl.innerText = "수코딩";
+</script> -->
