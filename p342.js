@@ -1343,3 +1343,92 @@ document.getElementById("title").innerHTML; -->
     aEl.setAttribute("href", "https://www.sucoding.kr");
     aEl.innerText = "수코딩";
 </script> -->
+
+<!-- <style>
+    .red-color{
+        color:red;
+    }
+</style>
+<a href="https://www.gilbut.co.kr" data-link="길벗">길벗</a>
+<script>
+    const aEl = document.querySelector("a");
+    aEl.setAttribute("data-link", "이지톡");
+    aEl.setAttribute("class", "red-color");
+</script> -->
+
+<!-- <a href="https://www.gilbut.co.kr" class="red-color">길벗</a>
+<script>
+    const aEl = document.querySelector("a");
+    aEl.removeAttribute("class");
+</script> -->
+
+<!-- <a href="#" class=""fz20>link</a>
+<script>
+    const aEl = document.querySelector("a");
+    aEl.classList.add("red-color");
+</script> -->
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Create Node</title>
+</head>
+<body>
+    <script></script>
+</body>
+</html> -->
+
+<!-- <script>
+    const aEl = document.createElement("a");
+</script> -->
+
+<!-- <script>
+    const aEl = document.createElement("a");
+    document.body.appendChild(aEl);
+</script> -->
+
+<!-- <script>
+    const aEl = document.createElement("a");
+    document.body.appendChild(aEl);
+    const txtEl = document.createTextNode("길벗");
+    document.querySelector("a").appendChild(txtEl)
+    const hrefAttr = document.createAttribute("href");
+    hrefAttr.value = "https://www.gilbut.co.kr";
+    document.querySelector("a").setAttributeNode(hrefAttr);
+</script> -->
+<!-- 
+<body>
+    <p>text 1</p>
+    <a href="https://www.gilbut.co.kr">길벗</a>
+    <a href="https://www.sucoding.kr">수코딩</a>
+    <script>
+        const pEl = document.querySelector("p");
+        pEl. parentNode.removeChild(pEl);
+    </script>
+</body> -->
+const deer = {
+    number:8,
+    feed:["이끼","풀","버섯",]
+};
+console.log("마리 수: "+deer.number);
+console.log("먹이 종류: "+deer.feed[1]);
+
+const santa = {
+    numberofgifts:48,
+    country:["japan", "germany", "switzerland", "norway"],
+};
+console.log("배달할 선물 개수: "+santa.numberofgifts);
+console.log("배달할 나라: "+santa.country[1]);
+
+const village = {
+    chimney:["5~20개","21~40개","41~60개","80개이상"],
+    population:["10~30명","31~60명","61~90명","91명이상"],
+}
+console.log("굴뚝 개수: "+village.chimney[2]);
+console.log("마을 인구수: "+village.population[1]);
+const gift = {
+    type:["guitar","bicycle","book","watch"],
+    wrappingcolor:["red","green","gold","silver"],
+};
+console.log("선물 종류: "+gift.type[0]);
+console.log("포장지 색: "+gift.wrappingcolor[1]);
