@@ -1432,3 +1432,106 @@ const gift = {
 };
 console.log("선물 종류: "+gift.type[0]);
 console.log("포장지 색: "+gift.wrappingcolor[1]);
+<!-- <script>
+    const img = document.createAttribute('img');
+    img.alt = "sample.jpg";
+    img.src = "샘플이미지";
+    document.body.createTextNode(img);
+</script> -->
+<!-- <body>
+    <form>
+        <input type="text">
+    </form>
+    <form>
+        <input ype="text">
+    </form>
+    <form>
+        <input type="text">
+    </form>
+</body> -->
+
+<!-- <body>
+    <form name="frm1">
+        <input type="text">
+    </form>
+    <form name="frm2">
+        <input type="text">
+    </form>
+    <form name="frm3">
+        <input type="text">
+    </form>
+</body> -->
+<!-- 
+<body>
+    <form name="frm1">
+        <label for="uname">이름</label>
+        <input type="text" id="uname" name="uname">
+        <label for="age">나이</label>
+        <input type="text" id="age" name="age">
+        <label for="gender">성별</label>
+        <select id="gender" name="gender">
+            <option value="male">male</option>
+            <option value="female">female</option>
+        </select>
+        <button type="submit">전송</button>
+    </form>
+</body> -->
+
+<!-- <form name="frm">
+    <input type="text" name="id">
+    <input type="password" name="pw">
+</form> -->
+
+<!-- <form name="frm">
+    <input type="text" name="id">
+    <input type="password" name="pw">
+</form>
+<script>
+    document.frm.id.value = 'jscoding';
+    document.frm.pw.value = 'aaaccc';
+</script> -->
+
+<!-- <form name="frm">
+    <textarea name="desc"></textarea>
+</form> -->
+
+<!-- <form name="frm">
+    <textarea name="desc"></textarea>
+</form>
+<script>
+    document.frm.desc.value = 'setting!';
+</script> -->
+
+<!-- <form>
+    <label><input type="checkbox" value="apple">사과</label>
+    <label><input type="checkbox" value="banana">바나나</label>
+    <label><input type="checkbox" value="orange">오렌지</label>
+    <label><input type="checkbox" value="melon">멜론</label>
+</form>
+
+const checkboxEls = document.querySelectorAll("[type='checkbox']");
+for(let i = 0; i < checkboxEls.length; i++){
+    if(checkboxEls[i].checked === true){
+    console.log(checkboxEls[i].value);
+    }
+} -->
+
+<!-- <form>
+    <label><input type="checkbox" value="apple">사과</label>
+    <label><input type="checkbox" value="banana">바나나</label>
+    <label><input type="checkbox" value="orange">오렌지</label>
+    <label><input type="checkbox" value="melon">멜론</label>
+</form>
+<script>
+    const checkboxEls = document.querySelectorAll("[type='checkbox']");
+    for(let i = 0; i < checkboxEls.length; i++){
+        checkboxEls[i].checked = true;
+    }
+</script> -->
+
+<!-- <form>
+    <label><input type="radio" name="fruits" value="apple">사과</label>
+    <label><input type="radio" name="fruits" value="banana">바나나</label>
+    <label><input type="radio" name="fruits" value="orange">오렌지</label>
+    <label><input type="radio" name="fruits" value="melon">멜론</label>
+</form> -->
