@@ -1535,3 +1535,102 @@ for(let i = 0; i < checkboxEls.length; i++){
     <label><input type="radio" name="fruits" value="orange">오렌지</label>
     <label><input type="radio" name="fruits" value="melon">멜론</label>
 </form> -->
+<!-- <form>
+    <label><input type="checkbox" value="apple">사과</label>
+    <label><input type="checkbox" value="banana">바나나</label>
+    <label><input type="checkbox" value="orange">오렌지</label>
+    <label><input type="checkbox" value="melon">멜론</label>
+</form> -->
+
+<!-- const checkboxEls = document.querySelectorAll("{type='checkbox'}");
+for(let i = 0; i < checkboxEls.length; i++){
+    if(checkboxEls[i].checked === true){
+        console.log(checkboxEls[i].value);
+    }
+} -->
+
+<!-- <form>
+    <label><input type="checkbox" value="appel">사과</label>
+    <label><input type="checkbox" value="banana">바나나</label>
+    <label><input type="checkbox" value="orange">오렌지</label>
+    <label><input type="checkbox" vlaue="melon">멜론</label>
+</form>
+<script>
+    const checkboxEls = document.querySelectorAll("[type='checkbox']");
+    for(let i = 0; i < checkboxEls.length; i++){
+        checkboxEls[i].checked = true;
+    }
+</script> -->
+
+<!-- <form>
+    <label><input type="radio" name="fruits" value="apple">사과</label>
+    <label><input type="radio" name="fruits" value="banana">바나나</label>
+    <label><input type="radio" name="fruits" value="orange">오렌지</label>
+    <label><input type="radio" name="fruits" value="melon">멜론</label>
+</form> -->
+
+<!-- const radioEls = document.querySelectorAll("[type='radio']");
+for(let i = 0; i < radioEls.length; i++){
+    if(radioEls[i].checked === true){
+        console.log(radioEls[i].value);
+    }
+} -->
+
+
+<!-- <form>
+        <label><input type="radio" name="fruits" value="apple">사과</label>
+    <label><input type="radio" name="fruits" value="banana">바나나</label>
+    <label><input type="radio" name="fruits" value="orange">오렌지</label>
+    <label><input type="radio" name="fruits" value="melon">멜론</label>
+</form>
+<script>
+    const radioEls = document.querySelectorAll("[type='radio']");
+    for(let i = 0; i < radioEls.length;i++){
+        if(radioEls[i].value === 'banana'){
+            radioEls[i].checked = true;
+        }
+    }
+</script> -->
+<!-- 
+<form>
+    <select>
+        <option value="apple">사과</option>
+        <option value="banana">바나나</option>
+        <option value="orange">오렌지</option>
+        <option value="melon">멜론</option>
+    </select>
+</form> -->
+
+<!-- <form>
+    <select>
+        <option value="apple">사과</option>
+        <option value="banana">바나나</option>
+        <option value="orange">오렌지</option>
+        <option value="melon">멜론</option>
+    </select>
+</form>
+<script>
+    const optionEls = document.querySelectorAll("option");
+    for(let i = 0; i <optionEls.length; i++){
+        if(optionEls[i].value === 'banana'){
+        }
+    }
+</script> -->
+
+<!-- <form name="frm">
+    <input type="file" name="upload">
+</form> -->
+<!-- 
+const files = document.frm.upload.files;
+files[0].name;
+files[0].size;
+files[0].type;
+filse[0].lastModifiedDate; -->
+
+<form name="frm1">
+    <label for="uname">이름</label>
+    <input type="text" id="uname" name="uname">
+    <label for="age">나이</label>
+    <input type="text" id="age"name="age">
+    <button type="submit">전송</button>
+</form>
