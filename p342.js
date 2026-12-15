@@ -1634,3 +1634,151 @@ filse[0].lastModifiedDate; -->
     <input type="text" id="age"name="age">
     <button type="submit">전송</button>
 </form>
+
+const checkboxEls = document.querySelectorAll("[type='checkbox']");
+for(let i = 0; i < checkboxEls.length; i++){
+    if(checkboxEls[i].checked === true){
+    console.log(checkboxEls[i].value);
+    }
+} -->
+
+<!-- <form>
+    <label><input type="checkbox" value="apple">사과</label>
+    <label><input type="checkbox" value="banana">바나나</label>
+    <label><input type="checkbox" value="orange">오렌지</label>
+    <label><input type="checkbox" value="melon">멜론</label>
+</form>
+<script>
+    const checkboxEls = document.querySelectorAll("[type='checkbox']");
+    for(let i = 0; i < checkboxEls.length; i++){
+        checkboxEls[i].checked = true;
+    }
+</script> -->
+
+<!-- <form>
+    <label><input type="radio" name="fruits" value="apple">사과</label>
+    <label><input type="radio" name="fruits" value="banana">바나나</label>
+    <label><input type="radio" name="fruits" value="orange">오렌지</label>
+    <label><input type="radio" name="fruits" value="melon">멜론</label>
+</form> -->
+
+
+<!-- 
+<form name="frm">
+    <input type="file" name="upload">
+</form> -->
+
+
+
+
+
+<!-- <form name="frm1">
+    <label for="uname">이름</label>
+    <input type="text" id="uname" name="name">
+    <label for="age">나이</label>
+    <input type="text" id="age" name="age">
+    <button type="submit">전송</button>
+</form> -->
+
+<!-- <body>
+    <form name="frm1">
+        <label for="uname">이름</label>
+        <input type="text" id="uname" name="uname">
+        <label for="age">나이</label>
+        <input type="text" id="age" name="age">
+        <label for="gender">성별</label>
+        <select id="gender" name="gender">
+            <option value="male">male</option>
+            <option valeu="female">female</option>
+        </select>
+        <button type="submit">전송</button>
+    </form>
+</body> -->
+
+<!-- <button onclick="clickEvent()">클릭</button>
+<script>
+    function clickEvent(){
+        alerr("click");
+    }
+</script> -->
+
+<!-- <form>
+    <input type="text" onfocus="focusEvent()" onblur="blurEvent()">
+</form>
+<script>
+    function focusEvent(){
+        console.log("focus on");
+    }
+    function blurEvent(){
+        console.log("focus out");
+    }
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.onclick = function(){
+        alert("click");
+    }
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.onclick = () => {
+        alert("arrow click");
+    }
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.onclick = clickEvent;
+    function clickEvent(){
+        alert("click");
+    }
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.addEventListener("click", function(){
+        alert("button click");
+    });
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    const clickEvent = () => {
+        alert("button Click");
+    }
+    btnEl.addEventListener("click",clickEvent);
+</script> -->
+
+<!-- 
+<button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    const clickEvent = () => {
+        alert("warning!");
+    }
+    btnEl.addEventListener("click",clickEvent);
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    const clickEvent = () => {
+        alert("warning!");
+    }
+    btnEl.addEventListener("click",clickEvent);
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.addEventListener("click", function(event){
+        console.log(event);
+    })
+</script> -->
