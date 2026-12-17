@@ -1782,3 +1782,66 @@ for(let i = 0; i < checkboxEls.length; i++){
         console.log(event);
     })
 </script> -->
+####
+
+################################################
+
+
+<!doctype html>
+<meta charset="utf-8">
+<style>
+    
+body{
+    margin: 0;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #101517;
+    color: white;
+    font-family: sans-serif;
+}
+.card {
+    --check:1.5em;
+    --gap: .25em;
+    --r: calc(var(--check) / 2 + var(--gap));
+    --c: calc(var(--r) * sqrt(2));
+    border-shape:       polygon(round var(--r),
+    0 var(--c), var(--c) calc(var(--c) * 2),
+    calc(var(--c) * 2) var(--c), var(--c)0, 
+    100% 0, 100% 100% , 0 100%);
+    position:relative;
+    padding: 64px 24px 24xp;
+    background: #213147;
+    border:2px solid #4388ff;
+}
+
+    input {
+        appearance: none;
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        margin: 0;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #435166;
+        cursor: pointer;
+    }
+    input:checked { background: #4388ff }
+    input:checked::after {
+        content:"?";
+        display: block;
+        color: white;
+        font: bold 20px/24px sans-serif;
+        text-align: center;
+    }
+    input:focus-visible { outline: 2px solid white; outline-offset: 3px }
+
+</style>
+
+
+<label class="class">
+    <input type="checkbox" checked>
+    작은
+</label>
+</html>
