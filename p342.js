@@ -1845,3 +1845,226 @@ body{
     작은
 </label>
 </html>
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.addEventListener("click", function(event){
+        console.log(`clientX:${event.clientX}`);
+        console.log(`clientY:${event.clientY}`);
+        console.log(`pageX:${event.pageX}`);
+        console.log(`pageY:${event.pageY}`);
+        console.log(`screenX:${event.screenX}`);
+        console.log(`screenY:${event.screenY}`);
+    })
+</script> -->
+
+<!-- <form>
+    <input type="text">
+</form>
+<script>
+    const inputEl = document.querySelector("input");
+    inputEl.addEventListener("keydown", function(event){
+        console.log(`keyCode:${event.keyCode}`);
+        console.log(`ctrlKey:${event.ctrlKey}`);
+        console.log(`altKey:${event.altKey}`);
+        console.log(`shiftKey:${event.shiftKey}`);
+    })
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.addEventListener("click", function(event){
+        console.log(event);
+    })
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.addEventListener("click",function(event){
+        console.log(event);
+    })
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.addEventListener("click", function(event){
+        console.log(`clientX:${event.clientX}`);
+        console.log(`clientY:${event.clientY}`);
+        console.log(`pageX:${event.pageX}`);
+        console.log(`pageY:${event.pageY}`);
+        console.log(`screenX:${event.screenX}`);
+        console.log(`screenY:${event.screenY}`);
+    })
+</script> -->
+
+<!-- <button>클릭</button>
+<script>
+    const btnEl = document.querySelector("button");
+    btnEl.addEventListener("click", function(event){
+        console.log(`clientX:${event.clientX}`);
+        console.log(`clientY:${event.clientY}`);
+        console.log(`pageX:${event.pageX}`);
+        console.log(`pageY:${event.pageY}`);
+        console.log(`screenX:${event.screenX}`);
+        console.log(`screenY:${event.screenY}`);
+    })
+</script> -->
+
+<!-- <form>
+    <input type="text">
+
+</form>
+<script>
+    const inputEl = document.querySelector("input");
+    inputEl.addEventListener("keydown",function(event){
+        console.log(`keyCode:${event.keyCode}`);
+        console.log(`ctrlKey:${event.ctrlKey}`);
+        console.log(`altKey:${event.altKey}`);
+        console.log(`shiftKey:${evnet.shiftKey}`);
+    })
+</script> -->
+
+<!-- <form>
+    <input type="text">
+</form>
+<script>
+    const inputEl = document.querySelector("input");
+    inputEl.addEventListener("keydown", function(evnet){
+        console.log(`keyCode:${event.keyCode}`);
+        console.log(`ctrlKey:${event.altKey}`);
+        console.log(`shiftKey:${evnet.shiftKey}`);
+    })
+</script> -->
+
+<!-- <a href="https://www.naver.com">네이버 이동</a>
+<a href="https://www.daum.net">다음 이동</a>
+<script>
+    const aEls = document.querySelectorAll("a");
+    for(let i = 0; i <aEls.length; i++){
+        aEls[i].addEventListener("click",function(e){
+            e.preventDefault();
+        });
+    }
+</script> -->
+
+<!-- <p>text-1</p>
+<p>text-2</p>
+<p>text-3</p>
+<script>
+    const pEls = document.querySelectorAll("p");
+    pEls.forEach((el) => {
+        el.addEventListener("click", function(){
+            console.log(this);
+        });
+    })
+</script> -->
+<!-- 
+<p>text-1</p>
+<p>text-2</p>
+<p>text-3</p>
+<script>
+    const pEls = document.querySelectorAll("p");
+    pEls.forEach((el) => {
+        el.addEventListener("click", function(){
+            console.log(this);
+        });
+    })
+</script> -->
+<!-- 
+<script>
+    const pEls = document.querySelectorAll("p");
+    pEls.forEach((el) => {
+        el.addEventListener("click",function(){
+            if(this.style.color === "red"){
+                this.style.color = "black";
+            }else{
+                this.style.color = "red";
+            }
+        });
+    })
+</script> -->
+
+<!-- <p>text-1</p>
+<p>text-2</p>
+<p>text-3</p>
+<script>
+    const pEls = document.querySelectorAll("p");
+    pEls.forEach((el) => {
+        el.addEventListener("click",function(){
+            if(this.style.color === "red"){
+                this.style.color = "black";
+            }else{
+                this.style.color = "red";
+            }
+        });
+    })
+</script> -->
+
+
+
+
+<!-- <!doctype html>
+<meta charset="utf-8">
+<style>
+    
+body{
+    margin: 0;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #101517;
+    color: white;
+    font-family: sans-serif;
+}
+.card {
+    --check:1.5em;
+    --gap: .25em;
+    --r: calc(var(--check) / 2 + var(--gap));
+    --c: calc(var(--r) * sqrt(2));
+    border-shape:       polygon(round var(--r),
+    0 var(--c), var(--c) calc(var(--c) * 2),
+    calc(var(--c) * 2) var(--c), var(--c)0, 
+    100% 0, 100% 100% , 0 100%);
+    position:relative;
+    padding: 64px 24px 24xp;
+    background: #213147;
+    border:2px solid #4388ff;
+}
+input {
+    appearance: none;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    margin: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #435166;
+    cursor: pointer;
+}
+input:checked { 
+    background: #4388ff 
+}
+input:checked::after {
+    content:"✔";
+    display: block;
+    color: white;
+    font: bold 20px/24px sans-serif;
+    text-align: center;
+}
+input:focus-visible { 
+    outline: 2px solid white; 
+    outline-offset: 3px 
+}
+
+</style>
+
+
+<label class="class">
+    <input type="checkbox" checked>
+    작은
+</label>
+</html> -->
