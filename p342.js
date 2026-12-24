@@ -2068,3 +2068,180 @@ input:focus-visible {
     작은
 </label>
 </html> -->
+
+
+
+
+
+<form action="#">
+    <fieldSet>
+        <legend">로그인</legend>
+        <button type="button">
+            log in with Google
+        </button>
+    </fieldSet>
+    <p>or</p>
+    <fieldset>
+        <legend>일반 로그인</legend>
+        <label for="username">
+            <input type="text" id="username" name="username" placeholder="Username">
+        </label>
+        <label for="password">
+            <input type="password" id="password" name="password" placeholder="Password">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   "
+        </label>
+        <button type="submit">
+            LOGIN
+        </button>
+    </fieldset>
+    <a href="#">Forgot your password</a>
+</form>
+
+
+
+
+
+
+
+
+
+<!-- <p>text-1</p>
+<p>text-2</p>
+<p>text-3</p>
+<script>
+    const pEls = document.querySelectorAll("p");
+    pEls.forEach((el) => {
+        el.addEventListener("click",function(){
+            if(this.style.color === "red"){
+                this.style.color = "black";
+            }else{
+                this.style.color = "red";
+            }
+        });
+    })
+</script> -->
+
+<!-- <a href="https://www.gilbut.co.kr">길벗</a>
+<script>
+    const aEl = document.querySelector("a");
+    aEl.addEventListener("click", function(e){
+        e.keyCode();
+    })
+</script> -->
+
+<!-- <form action="#">
+    <fieldSet>
+        <legend">로그인</legend>
+        <button type="button">
+            log in with Google
+        </button>
+    </fieldSet>
+    <p>or</p>
+    <fieldset>
+        <legend>일반 로그인</legend>
+        <label for="username">
+            <input type="text" id="username" name="username" placeholder="Username">
+        </label>
+        <label for="password">
+            <input type="password" id="password" name="password" placeholder="Password">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   "
+        </label>
+        <button type="submit">
+            LOGIN
+        </button>
+    </fieldset>
+    <a href="#">Forgot your password</a>
+</form> -->
+
+<!-- <!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/
+    font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLKIlwQp6LF
+    nl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOwaZqXgel0g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <header>
+        <div class="container"> 
+            <h1>
+                <button>SU</button>
+            </h1>
+            <nav>
+                <ul>
+                     
+                     <li>
+                        <button>About</button>
+                     </li>
+                     <li>
+                        <button>Features</button>
+                     </li>
+                     <li>
+                        <button>Portfolio</button>
+                     </li>
+                        <li>
+                        <button>Contact</button>
+                     </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+</body>
+</html>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+a, a:link, a:visited{
+    color:inherit;
+    text-decoration:none;
+}
+li{
+    list-style:none;
+}
+
+.container{/* 1️⃣ */
+    width:1140px;
+    margin:0 auto;
+}
+header{ /* 2️⃣ */
+    position:absolute;
+    color:black;
+    top:0;
+    z-index:1;
+    width:100%;
+    padding:1rem;
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+}
+
+header nav ul{
+    display:flex;
+}
+header nav ul li{
+    padding:10px;
+}
+header button{
+    background:transparent;
+    border:0;
+    cursor:pointer;
+}
+header h1 button{
+    font-size:2rem;
+    font-weight:bold;
+}
+header nav ul li button{
+    font-size:1.2rem;
+} -->
+
